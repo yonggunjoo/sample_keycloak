@@ -1,0 +1,196 @@
+/* 로그인 페이지 배경 */
+.login-pf body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 로그인 박스 컨테이너 */
+#kc-form {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* 헤더 스타일 */
+#kc-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#kc-header-wrapper {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* 폼 그룹 */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* 레이블 */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* 입력 필드 */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* 로그인 버튼 */
+#kc-login {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+#kc-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+#kc-login:active {
+    transform: translateY(0);
+}
+
+/* Remember Me 체크박스 */
+.checkbox label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.checkbox input[type="checkbox"] {
+    margin-right: 8px;
+    width: auto;
+}
+
+/* 비밀번호 찾기 링크 */
+#kc-form-options a,
+#kc-registration a {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+#kc-form-options a:hover,
+#kc-registration a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+/* 폼 옵션 영역 */
+#kc-form-options {
+    float: left;
+}
+
+.kcFormOptionsWrapperClass {
+    float: right;
+}
+
+/* 회원가입 영역 */
+#kc-registration-container {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+#kc-registration {
+    font-size: 14px;
+    color: #666;
+}
+
+/* 에러 메시지 */
+#input-error,
+.kc-feedback-text {
+    display: block;
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* 알림 메시지 */
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.alert-error {
+    background-color: #fee;
+    border: 1px solid #fcc;
+    color: #c33;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    #kc-form {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+
+    #kc-header-wrapper {
+        font-size: 24px;
+    }
+}
+
+/* Clear float */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}

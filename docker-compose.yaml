@@ -1,0 +1,20 @@
+version: '3'
+services:
+  auth:
+    image: quay.io/keycloak/keycloak:latest
+    container_name: ${PROJECT_NAME}_auth
+    command:
+      - start-dev
+      - --http-enabled=true
+      - --log-level=org.keycloak.protocol.saml:TRACE
+    ports:
+      - 8880:8080
+    environment:
+      - KC_BOOTSTRAP_ADMIN_USERNAME=${ADMIN_USERNAME}
+      - KC_BOOTSTRAP_ADMIN_PASSWORD=${ADMIN_PASSWORD}
+      - KC_HTTP_RELATIVE_PATH=/auth
+    volumes:
+      - keycloak_data:/opt/keycloak/data
+      - ./themes:/opt/keycloak/themes  # 로컬 themes 폴더를 컨테이너로 마운트
+volumes:
+  keycloak_data:
